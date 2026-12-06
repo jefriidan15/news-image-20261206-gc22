@@ -1,8 +1,8 @@
 # Daily Globe — 6 December 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261206-blue)](https://make.fun/bounty/news-image-20261206)
-[![date](https://img.shields.io/badge/date-2026--12--06-red)](https://make.fun/bounty/news-image-20261206)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/jefriidan15/news-image-20261206-gc22/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/jefriidan15/news-image-20261206-gc22/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 A broadsheet front page summing up the world's news of **Sunday 6 December 2026**
 in one image: the US F-16 shot down near the Strait of Hormuz and its pilot's
